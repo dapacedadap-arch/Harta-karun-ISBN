@@ -53,3 +53,6 @@ Gambar bersifat opsional: tanpa gambar, aplikasi tetap berjalan dengan latar gra
 ## Teknologi
 
 Python · Streamlit · pandas · HTML/CSS
+
+
+[![Buka aplikasi](qr_aplikasi_peta_harta_isbn.png)](https://harta-karun-isbn.streamlit.app/)
